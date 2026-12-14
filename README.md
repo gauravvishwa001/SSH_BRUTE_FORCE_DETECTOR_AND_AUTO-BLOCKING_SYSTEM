@@ -1,7 +1,6 @@
-# SSH_BRUTE_FORCE_DETECTOR
+# SSH Brute Force Detection and Auto Blocking System
 SSH brute force detection and IP blocking using Bash scripting and FirewallD
 
-# SSH Brute Force Detection and Auto Blocking System
 
 ## 1. Introduction
 
