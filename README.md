@@ -73,3 +73,7 @@ The purpose of this project is to monitor SSH authentication logs, identify repe
 This project demonstrates how Bash scripting and Linux firewall management can be used to automate basic SSH security monitoring.
 
 It provides practical knowledge of Linux authentication logs, IP address analysis, firewall management, and security automation.
+
+# Screenshots Demonstrates SSH Brute-Force Detection, Authentication Log-Monitoring, and IP Blocking Functionality. 
+<img width="1164" height="605" alt="Screenshot_2026-12-14_14_18_25" src="https://github.com/user-attachments/assets/a3163cc1-9ec4-4c24-9c09-bfe2c845786f" />
+<img width="1164" height="605" alt="Screenshot_2026-12-14_14_18_59" src="https://github.com/user-attachments/assets/d5472e2e-655c-4da2-a75f-5f4c2cfb3db8" />
